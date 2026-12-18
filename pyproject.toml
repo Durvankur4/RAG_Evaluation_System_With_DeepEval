@@ -1,0 +1,20 @@
+[project]
+name = "rag-evaluation-system-with-deepeval"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Durvankur4", email = "durvankurchavan4@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "pymupdf>=2.3",
+]
+
+[project.scripts]
+rag-evaluation-system-with-deepeval = "rag_evaluation_system_with_deepeval:main"
+
+[build-system]
+requires = ["uv_build>=0.13.17,<0.14.0"]
+build-backend = "uv_build"
