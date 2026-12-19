@@ -1,0 +1,20 @@
+{"question": "What is the scientific name of the Arctic fox?", "expected_answer": "Vulpes lagopus."}
+  {"question": "How tall is the Arctic fox at the shoulder?", "expected_answer": "25-30 cm (9.8-11.8 in)."}
+  {"question": "How often does the Arctic fox shed, and how long is its winter coat compared with its summer coat?", "expected_answer": "It sheds twice a year, and its winter coat is twice as long as its summer coat."}
+  {"question": "How does the coat of the white morph change from summer to winter?", "expected_answer": "It changes from a generally brown coat with lighter brown-to-cream sides and belly to an entirely white coat."}
+  {"question": "Where is the blue coat morph most common, and what percentage does it make up in each region?", "expected_answer": "Iceland and Fennoscandia. It makes up 65-70% of the population in Iceland and 25-30% in Fennoscandia."}
+  {"question": "How do the Arctic fox's compact body, short muzzle and legs, and short ears help it conserve heat?", "expected_answer": "They reduce its surface area relative to its volume, leaving less of its body exposed to the cold."}
+  {"question": "How much lower are the Arctic fox's mass-specific and total basal metabolic rates in winter than in summer?", "expected_answer": "The mass-specific rate is 37% lower, and the total rate is 27% lower."}
+  {"question": "How deep beneath the snow can an Arctic fox hear a burrowing lemming, and how does it catch the prey?", "expected_answer": "It can hear lemmings beneath 4-5 inches of snow and catches them by pouncing through the snow."}
+  {"question": "How far away can Arctic foxes smell carcasses left by polar bears?", "expected_answer": "10-40 km (6.2-24.9 mi)."}
+  {"question": "Do Arctic foxes hibernate, and how do they conserve fat in winter?", "expected_answer": "They stay active year-round and conserve fat by moving less."}
+  {"question": "Why do Arctic foxes choose south-facing dens?", "expected_answer": "South-facing dens get more warmth from the sun."}
+  {"question": "When do Arctic foxes usually breed, and how long is gestation?", "expected_answer": "They usually breed in April and May, and gestation lasts about 52 days."}
+  {"question": "How does food availability affect litter size in inland white morphs compared with coastal blue morphs?", "expected_answer": "Inland white morphs can have 6-18 pups when lemmings are abundant and often skip breeding when food is scarce. Coastal blue morphs typically have 5-6 pups each year because food availability is more consistent."}
+  {"question": "At what ages do Arctic fox pups first leave the den and finish weaning?", "expected_answer": "They emerge at 3-4 weeks old and are weaned by 7 weeks."}
+  {"question": "Which two non-animal foods does the PDF mention as evidence that Arctic foxes can be considered omnivores?", "expected_answer": "Berries and seaweed."}
+  {"question": "What percentage of snow goose eggs collected by Arctic foxes in Canada is cached?", "expected_answer": "80-97%."}
+  {"question": "What does the name lagopus mean, and what feature does it refer to?", "expected_answer": "It means 'hare foot' and refers to the fur on the Arctic fox's feet, which resembles that of cold-climate hares."}
+  {"question": "How did the Arctic fox reach Iceland, and when did it arrive?", "expected_answer": "It walked across the frozen sea at the end of the last ice age."}
+  {"question": "How far did the GPS-tracked female Arctic fox travel from Spitsbergen to Ellesmere Island, how long did it take, and which location did she pass through?", "expected_answer": "She traveled 3,506 km (2,179 mi) in 76 days, passing through Greenland."}
+  {"question": "How does the Arctic fox's global IUCN status compare with its status in Fennoscandia as of 2026, according to the PDF?", "expected_answer": "It has been listed globally as Least Concern since 2004, while the Fennoscandian population is listed as Endangered as of 2026."}
