@@ -20,13 +20,12 @@ def extractor_path (pdf_path : str | Path) -> List[str]:
             if text :
                 paragraph.append(text)
 
-    print(paragraph)
+    return paragraph
+
 
         
 
-extractor_path("/Users/durvankur/WORK/RAG_Evaluation_System_With_DeepEval/pdfs/Arctic fox - Wikipedia.pdf")
-
-
+# extractor_path("/Users/durvankur/WORK/RAG_Evaluation_System_With_DeepEval/pdfs/Arctic fox - Wikipedia.pdf")
 
 
 
