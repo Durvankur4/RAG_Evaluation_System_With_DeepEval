@@ -1019,6 +1019,7 @@ dependencies = [
     { name = "langchain" },
     { name = "langchain-openai" },
     { name = "langchain-openrouter" },
+    { name = "pydantic" },
     { name = "pymupdf" },
 ]
 
@@ -1028,6 +1029,7 @@ requires-dist = [
     { name = "langchain", specifier = ">=1.7.0" },
     { name = "langchain-openai", specifier = ">=1.8.11" },
     { name = "langchain-openrouter", specifier = ">=0.3.0" },
+    { name = "pydantic", specifier = ">=2.14.4" },
     { name = "pymupdf", specifier = ">=2.3" },
 ]
 

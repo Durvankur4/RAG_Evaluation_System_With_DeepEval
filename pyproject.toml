@@ -12,6 +12,7 @@ dependencies = [
     "langchain>=1.7.0",
     "langchain-openai>=1.8.11",
     "langchain-openrouter>=0.3.0",
+    "pydantic>=2.14.4",
     "pymupdf>=2.3",
 ]
 
