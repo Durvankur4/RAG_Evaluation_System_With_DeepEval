@@ -1,11 +1,11 @@
 import json
 from statistics import mean
 
-with open("evaluated_results2.jsonl", "r", encoding="utf-8")as file:
+with open("evaluated_results3.jsonl", "r", encoding="utf-8")as file:
     results = [json.loads(line) for line in file]
 
 experiment = {
-    "experiment": "experiment_v2_k1",
+    "experiment": "experiment_v1_k2",
     "retriever_k": 3,
     "number_of_test_cases" : len(results),
 
@@ -17,7 +17,7 @@ experiment = {
     }
 }
 
-with open("experiment_v2.jsonl", "w", encoding="utf-8") as file:
+with open("experiment_v3.jsonl", "w", encoding="utf-8") as file:
     json.dump(experiment, file, indent=4)
 
-print("experiment saved to experiment_v2.jsonl")
+print("experiment saved to experiment_v3.jsonl")

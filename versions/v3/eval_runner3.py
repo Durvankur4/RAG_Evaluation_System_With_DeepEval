@@ -24,8 +24,8 @@ with open("eval_dataset_questions.jsonl","r",encoding="UTF-8") as file:
         results.append(result)
         print(f"\nAnswer: {rag_result['answer']}")
 
-with open("results2.jsonl","w",encoding="UTF-8") as file :
+with open("results3.jsonl","w",encoding="UTF-8") as file :
     for result in results:
         file.write(json.dumps(result, ensure_ascii=False) + "\n")
 
-print("\nDone! saved to results2.jsonl")
+print("\nDone! saved to results3.jsonl")

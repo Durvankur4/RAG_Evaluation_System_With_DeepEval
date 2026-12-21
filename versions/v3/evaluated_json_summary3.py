@@ -1,7 +1,7 @@
 import json
 from statistics import mean
 
-with open("evaluated_results2.jsonl", "r", encoding="utf-8")as file:
+with open("evaluated_results3.jsonl", "r", encoding="utf-8")as file:
     results = [json.loads(line) for line in file]
 
 metrics = [

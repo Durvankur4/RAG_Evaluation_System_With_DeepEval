@@ -16,7 +16,7 @@ from deepeval.test_case import LLMTestCase, SingleTurnParams
 
 load_dotenv()
 
-with open("results2.jsonl", "r", encoding="utf-8") as file:
+with open("results3.jsonl", "r", encoding="utf-8") as file:
     results = [json.loads(line) for line in file if line.strip()]
 
 question_tests = []
@@ -111,8 +111,8 @@ for original_result, test_result in zip(
     }
     evaluated_results.append(evaluated_result)
 
-with open("evaluated_results2.jsonl", "w", encoding="utf-8") as file:
+with open("evaluated_results3.jsonl", "w", encoding="utf-8") as file:
     for result in evaluated_results:
         file.write(json.dumps(result, ensure_ascii=False) + "\n")
 
-print("\nDone! Results saved to evaluated_results2.jsonl")
+print("\nDone! Results saved to evaluated_results3.jsonl")
