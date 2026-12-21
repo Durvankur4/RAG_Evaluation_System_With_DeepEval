@@ -1,0 +1,11 @@
+{
+    "experiment": "experiment_v3_k3",
+    "retriever_k": 3,
+    "number_of_test_cases": 20,
+    "metrics": {
+        "answer_relevancy": 0.865909090909091,
+        "faithfulness": 0.8910714285714285,
+        "context_relevancy": 0.4421969696969697,
+        "correctness": 0.7000000000000001
+    }
+}

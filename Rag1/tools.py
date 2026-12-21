@@ -9,7 +9,7 @@ def collecting_info(querry:str):
 
     global last_retrieved_context
 
-    docs = vector_store.similarity_search(querry, k=3)
+    docs = vector_store.similarity_search(querry, k=1)
 
     last_retrieved_context = [doc.page_content for doc in docs]
 
