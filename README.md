@@ -2,14 +2,6 @@
 
 A local evaluation pipeline that lets developers measure whether a retrieval-augmented generation (RAG) system retrieves the right PDF passages and answers questions correctly, using models served by Ollama.
 
-## Demo
-
-<!-- TODO: add demo GIF -->
-<!-- TODO: add live demo link -->
-**TODO:** Add a demo GIF or short video showing someone asking a question about the PDF and running the evaluation summary.
-
-**Live demo:** TODO: add live link.
-
 ## Why it matters
 
 Changing a prompt, retrieval setting or chunking method can quietly make a RAG system worse. Trying a few questions by hand does not show whether a failure came from retrieval or from answer generation. This project runs the same 20 questions through the pipeline and scores retrieval and answers separately, without a paid API.
@@ -122,12 +114,7 @@ The table below was calculated from the saved per-question evaluations: one PDF 
 
 These are LLM-judge scores on a small dataset. Contextual relevancy is the weakest metric across all three saved runs. The `experiment_v*.jsonl` summary files do not consistently match their version folders or retrieval settings: the averages in v1 match `experiment_v3.jsonl`, and those in v3 match `experiment_v1.jsonl`. The retrieval settings for each saved run therefore need to be confirmed.
 
-<!-- TODO: rerun with confirmed settings and add missing measurements -->
-| Additional measurement | Value |
-| --- | --- |
-| Faithfulness, answer relevancy, contextual relevancy and correctness on N documents, with documented retrieval settings | TODO |
-| Median and p95 answer latency per query | TODO |
-| Cost per query, or local hardware and evaluation runtime | TODO |
+Latency, cost, and multi-document measurements are not recorded yet.
 
 ## Project structure
 
